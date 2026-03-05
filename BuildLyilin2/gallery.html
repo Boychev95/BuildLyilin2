@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildLyilin2 – Галерия</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">BuildLyilin2</div>
+        <div class="slogan">Модерен живот. Ново начало.</div>
+        <div class="menu-btn" onclick="toggleMenu()">≡</div>
+    </header>
+
+    <!-- SIDE MENU -->
+    <nav id="sideMenu" class="side-menu">
+        <div class="close-btn" onclick="toggleMenu()">✕</div>
+
+        <a href="index.html">НАЧАЛО</a>
+        <a href="about.html">ЗА НАС</a>
+        <a href="location.html">ЛОКАЦИЯ</a>
+        <a href="gallery.html" class="active">ГАЛЕРИЯ</a>
+        <a href="contact.html">КОНТАКТИ</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="gallery-page">
+
+        <div class="gallery-wrapper">
+
+            <!-- LEFT SIDE – 3x3 GRID -->
+            <div class="gallery-grid">
+                <img src="images/g1.jpg" onclick="showImage(this.src)">
+                <img src="images/g2.jpg" onclick="showImage(this.src)">
+                <img src="images/g3.jpg" onclick="showImage(this.src)">
+                <img src="images/g4.jpg" onclick="showImage(this.src)">
+                <img src="images/g5.jpg" onclick="showImage(this.src)">
+                <img src="images/g6.jpg" onclick="showImage(this.src)">
+                <img src="images/g7.jpg" onclick="showImage(this.src)">
+                <img src="images/g8.jpg" onclick="showImage(this.src)">
+                <img src="images/g9.jpg" onclick="showImage(this.src)">
+                <img src="images/g10.jpg" onclick="showImage(this.src)">
+                <img src="images/g11.jpg" onclick="showImage(this.src)">
+                <img src="images/g12.jpg" onclick="showImage(this.src)">
+            </div>
+
+            <!-- RIGHT SIDE – BIG IMAGE -->
+            <div class="gallery-preview">
+                <img id="bigImage" src="images/g1.jpg" alt="Голяма снимка">
+            </div>
+
+        </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">✕</span>
+        <img id="lightboxImage" class="lightbox-img" alt="Lightbox">
+
+       <div class="lightbox-arrow left" onclick="prevImage(event)">❮</div>
+<div class="lightbox-arrow right" onclick="nextImage(event)">❯</div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-left">Телефон: 0888 000 000</div>
+        <div class="footer-center">BuildLyilin2</div>
+        <div class="footer-right">Email: info@buildlyilin2.bg</div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
