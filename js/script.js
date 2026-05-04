@@ -14,13 +14,14 @@ let slides = null;
 
 document.addEventListener("DOMContentLoaded", () => {
     slides = document.querySelectorAll(".slide");
-    showSlide(slideIndex);
-    setInterval(nextSlide, 4000); // autoplay
+    if (slides.length > 0) {
+        showSlide(slideIndex);
+        setInterval(nextSlide, 4000);
+    }
 });
 
 function showSlide(index) {
     if (!slides) return;
-
     slides.forEach(slide => slide.classList.remove("active"));
     slides[index].classList.add("active");
 }
@@ -66,21 +67,6 @@ function showImage(src) {
     openLightbox(galleryImages[currentIndex]);
 }
 
-function openLightbox(src) {
-    const lb = document.getElementById("lightbox");
-    const img = document.getElementById("lightboxImage");
-    if (!lb || !img) return;
-
-    img.src = src;
-    lb.style.display = "flex";
-}
-
-function closeLightbox() {
-    const lb = document.getElementById("lightbox");
-    if (!lb) return;
-    lb.style.display = "none";
-}
-
 function nextImage(event) {
     if (event) event.stopPropagation();
     currentIndex = (currentIndex + 1) % galleryImages.length;
@@ -112,3 +98,55 @@ setInterval(() => {
         updateImages();
     }
 }, 4000);
+
+/* ----------------------------------------------------
+   BUILDING PAGE – MAIN IMAGE SWITCH
+---------------------------------------------------- */
+
+function setMainImage(src) {
+    const main = document.getElementById("mainImage");
+    if (main) main.src = src;
+}
+
+/* ----------------------------------------------------
+   GLOBAL LIGHTBOX (WORKS ON ALL PAGES)
+---------------------------------------------------- */
+
+document.addEventListener("DOMContentLoaded", () => {
+    if (!document.getElementById("lightbox")) {
+        const lb = document.createElement("div");
+        lb.id = "lightbox";
+        lb.classList.add("lightbox");
+
+        const img = document.createElement("img");
+        img.id = "lightboxImage";
+
+        const closeBtn = document.createElement("div");
+        closeBtn.classList.add("lightbox-close");
+        closeBtn.innerHTML = "✕";
+        closeBtn.onclick = closeLightbox;
+
+        lb.appendChild(img);
+        lb.appendChild(closeBtn);
+
+        lb.onclick = (e) => {
+            if (e.target === lb) closeLightbox();
+        };
+
+        document.body.appendChild(lb);
+    }
+});
+
+function openLightbox(src) {
+    const lb = document.getElementById("lightbox");
+    const img = document.getElementById("lightboxImage");
+    if (!lb || !img) return;
+
+    img.src = src;
+    lb.style.display = "flex";
+}
+
+function closeLightbox() {
+    const lb = document.getElementById("lightbox");
+    if (lb) lb.style.display = "none";
+}
