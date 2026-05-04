@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жилищна сграда Витоша – КОЛОС 33</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <div class="logo">КОЛОС <span class="green">33</span></div>
+        <div class="slogan">Строителство. Качество. Доверие.</div>
+        <div class="menu-btn" onclick="toggleMenu()">≡</div>
+    </div>
+</header>
+
+<nav id="sideMenu" class="side-menu">
+    <div class="close-btn" onclick="toggleMenu()">✕</div>
+
+    <a href="../index.html">НАЧАЛО</a>
+    <a href="../about.html">ЗА ФИРМАТА</a>
+    <a href="../building.html" class="active">СГРАДИ</a>
+    <a href="../contact.html">КОНТАКТИ</a>
+</nav>
+
+<!-- TOP SECTION -->
+<div class="building-top-wrapper">
+
+    <!-- LEFT: THUMBNAILS -->
+    <div class="building-thumbs">
+        <img src="../images/Vitosha/00.png" onclick="setMainImage(this.src)">
+        <img src="../images/Vitosha/01.png" onclick="setMainImage(this.src)">
+        <img src="../images/Vitosha/02.png" onclick="setMainImage(this.src)">
+        <img src="../images/Vitosha/12.png" onclick="setMainImage(this.src)">
+        <img src="../images/Vitosha/22.png" onclick="setMainImage(this.src)">
+        <img src="../images/Vitosha/33.png" onclick="setMainImage(this.src)">
+    </div>
+
+    <!-- RIGHT: MAIN IMAGE + DESCRIPTION -->
+    <div class="building-main">
+        <img id="mainImage" src="../images/Vitosha/S3.png" onclick="openLightbox(this.src)">
+
+        <div class="building-description">
+            <h1>Жилищна сграда Витоша</h1>
+
+            <p>
+                „Жилищна сграда Витоша“ е модерен жилищен проект, отличаващ се с
+                съвременна архитектура, функционални разпределения и висококачествени
+                материали. Сградата предлага комфортна среда и отлична локация в един
+                от най‑предпочитаните райони на София.
+            </p>
+
+            <p>
+                Проектът включва разнообразие от жилища, подходящи както за семейства,
+                така и за инвестиция. Изпълнен е с внимание към детайла и модерни
+                фасадни решения.
+            </p>
+
+            <h3>Статус: Готова</h3>
+        </div>
+    </div>
+
+</div>
+
+<!-- LOCATION -->
+<section class="location-full">
+    <h2>Локация</h2>
+
+    <div class="location-map-full">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11723.846246188783!2d23.239680441437205!3d42.72570430171728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40aa9a7f8fbedc49%3A0xd3ae64a38d3161cd!2z0LYu0LouINCb0Y7Qu9C40L0gMiwgMTM0MyBTb2ZpYQ!5e0!3m2!1sen!2sbg!4v1777910030273!5m2!1sen!2sbg"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+<footer class="footer">
+    <div>Телефон: 0888 000 000</div>
+    <div>КОЛОС <span class="green">33</span></div>
+    <div>Email: info@kolos33.bg</div>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
