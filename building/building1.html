@@ -9,32 +9,50 @@
 <body>
 
     <!-- HEADER -->
-    <header class="header">
-        <div class="logo">КОЛОС <span style="color:#4CAF50;">33</span></div>
+<header class="header">
+    <div class="header-inner">
+        <div class="logo">КОЛОС <span class="green">33</span></div>
         <div class="slogan">Строителство. Качество. Доверие.</div>
         <div class="menu-btn" onclick="toggleMenu()">≡</div>
-    </header>
+    </div>
+</header>
 
     <!-- SIDE MENU -->
-    <nav id="sideMenu" class="side-menu">
-        <div class="close-btn" onclick="toggleMenu()">✕</div>
+<nav id="sideMenu" class="side-menu">
+    <div class="close-btn" onclick="toggleMenu()">✕</div>
 
-        <a href="../index.html">НАЧАЛО</a>
-        <a href="../about.html">ЗА ФИРМАТА</a>
-        <a href="../building.html" class="active">СГРАДИ</a>
-        <a href="../contact.html">КОНТАКТИ</a>
-    </nav>
+    <a href="../index.html">НАЧАЛО</a>
+    <a href="../about.html">ЗА ФИРМАТА</a>
+    <a href="../building.html" class="active">СГРАДИ</a>
+    <a href="../contact.html">КОНТАКТИ</a>
+</nav>
 
-    <!-- MAIN CONTENT -->
-    <div class="about-wrapper">
+<!-- TOP SECTION: THUMBS + MAIN IMAGE + DESCRIPTION -->
+<div class="building-top-wrapper">
 
-        <!-- LEFT COLUMN – IMAGE -->
-        <div class="about-image">
-            <img src="../images/Lulin/about.jpg" alt="Жилищна сграда Люлин">
-        </div>
+    <!-- LEFT: THUMBNAILS -->
+    <div class="building-thumbs">
+        <img src="../images/Lulin/about.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g1.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g2.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g3.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g4.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g5.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g6.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g7.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g8.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g9.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g10.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g11.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g12.jpg" onclick="setMainImage(this.src)">
+        <img src="../images/Lulin/g13.jpg" onclick="setMainImage(this.src)">
+    </div>
 
-        <!-- RIGHT COLUMN – TEXT -->
-        <div class="about-text">
+    <!-- RIGHT: MAIN IMAGE + DESCRIPTION -->
+    <div class="building-main">
+        <img id="mainImage" src="../images/Lulin/about.jpg" onclick="openLightbox(this.src)">
+
+        <div class="building-description">
             <h1>Жилищна сграда Люлин</h1>
 
             <p>
@@ -54,59 +72,28 @@
 
             <h3>Статус: Готова</h3>
         </div>
-
     </div>
 
-    <!-- GALLERY -->
-    <div class="about-wrapper" style="flex-direction: column;">
-        <h2 style="margin-bottom: 20px;">Галерия</h2>
+</div>
 
-        <div style="
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 12px;
-        ">
-            <img src="../images/Lulin/about.jpg" style="width:100%; border-radius:8px;">
-
-            <img src="../images/Lulin/g1.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g2.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g3.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g4.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g5.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g6.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g7.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g8.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g9.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g10.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g11.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g12.jpg" style="width:100%; border-radius:8px;">
-            <img src="../images/Lulin/g13.jpg" style="width:100%; border-radius:8px;">
-        </div>
-    </div>
-
-    <!-- LOCATION FULL WIDTH -->
-<<section class="location-full">
-    <h2>Локация</h2>
+<!-- LOCATION SECTION (FIXED) -->
+<section class="location-full">
 
     <div class="location-map-full">
         <iframe 
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11723.846246188783!2d23.239680441437205!3d42.72570430171728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40aa9a7f8fbedc49%3A0xd3ae64a38d3161cd!2z0LYu0LouINCb0Y7Qu9C40L0gMiwgMTM0MyBTb2ZpYQ!5e0!3m2!1sen!2sbg!4v1777910030273!5m2!1sen!2sbg"
             allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
+            loading="lazy">
         </iframe>
     </div>
 </section>
 
+<footer class="footer">
+    <div>Телефон: 0888 000 000</div>
+    <div>КОЛОС <span class="green">33</span></div>
+    <div>Email: info@kolos33.bg</div>
+</footer>
 
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-left">Телефон: 0888 000 000</div>
-        <div class="footer-center">КОЛОС 33</div>
-        <div class="footer-right">Email: info@kolos33.bg</div>
-    </footer>
-
-    <script src="../js/script.js"></script>
+<script src="../js/script.js"></script>
 </body>
 </html>
